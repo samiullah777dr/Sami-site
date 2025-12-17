@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sami Ullah - Professional Digital Marketing</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Arial', sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Header */
+        header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 1rem 0; position: fixed; width: 100%; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.8rem; font-weight: bold; }
+        .nav-links { display: flex; list-style: none; gap: 2rem; }
+        .nav-links a { color: white; text-decoration: none; transition: opacity 0.3s; }
+        .nav-links a:hover { opacity: 0.8; }
+        
+        /* Hero */
+        .hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23667eea" width="1200" height="600"/><text x="50%" y="50%" font-family="Arial" font-size="40" fill="white" text-anchor="middle" dy=".3em">Digital Marketing Excellence</text></svg>'); background-size: cover; height: 100vh; display: flex; align-items: center; text-align: center; color: white; padding-top: 80px; }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 1rem; animation: fadeInUp 1s ease; }
+        .hero p { font-size: 1.3rem; margin-bottom: 2rem; animation: fadeInUp 1s ease 0.2s both; }
+        .cta-btn { background: #ff6b6b; color: white; padding: 1rem 2rem; text-decoration: none; border-radius: 50px; font-weight: bold; transition: transform 0.3s, box-shadow 0.3s; animation: fadeInUp 1s ease 0.4s both; }
+        .cta-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(255,107,107,0.3); }
+        
+        /* Sections */
+        section { padding: 80px 0; }
+        .about { background: #f8f9fa; }
+        .services { background: white; }
+        .stats { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-align: center; }
+        .contact { background: #f8f9fa; }
+        
+        h2 { font-size: 2.5rem; text-align: center; margin-bottom: 3rem; color: #333; }
+        .about h2 { color: #667eea; }
+        
+        /* Services Grid */
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .service-card { background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); text-align: center; transition: transform 0.3s; }
+        .service-card:hover { transform: translateY(-10px); }
+        .service-card i { font-size: 3rem; color: #667eea; margin-bottom: 1rem; }
+        .service-card h3 { margin-bottom: 1rem; color: #333; }
+        
+        /* Stats */
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; }
+        .stat { text-align: center; }
+        .stat-number { font-size: 3rem; font-weight: bold; margin-bottom: 0.5rem; }
+        
+        /* Contact */
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+        .contact-info h3 { color: #667eea; margin-bottom: 1rem; }
+        .contact-info p { margin-bottom: 1rem; font-size: 1.1rem; }
+        .contact-form { background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group input, .form-group textarea { width: 100%; padding: 1rem; border: 2px solid #eee; border-radius: 10px; font-size: 1rem; transition: border-color 0.3s; }
+        .form-group input:focus, .form-group textarea:focus { outline: none; border-color: #667eea; }
+        .form-group textarea { height: 120px; resize: vertical; }
+        .submit-btn { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 1rem 2rem; border: none; border-radius: 10px; font-size: 1.1rem; cursor: pointer; width: 100%; transition: transform 0.3s; }
+        .submit-btn:hover { transform: translateY(-2px); }
+        
+        /* Footer */
+        footer { background: #333; color: white; text-align: center; padding: 2rem 0; }
+        .footer-content { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .contact-details { font-size: 1.1rem; }
+        .contact-details strong { color: #667eea; }
+        
+        /* Animations */
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2.5rem; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .footer-content { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <div class="logo">Sami Ullah</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Professional Digital Marketing</h1>
+            <p>Grow your business with proven digital marketing strategies by Sami Ullah</p>
+            <a href="#contact" class="cta-btn">Get Started Today</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Sami Ullah</h2>
+            <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+                <p>Expert digital marketer based in Lodhran, delivering results-driven strategies for businesses of all sizes. With years of experience in SEO, social media marketing, and paid advertising, Sami Ullah helps brands achieve measurable growth.</p>
+                <p>Committed to excellence and client success through data-driven approaches and creative solutions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div style="font-size: 3rem; color: #667eea;">🔍</div>
+                    <h3>SEO Optimization</h3>
+                    <p>Rank higher on Google with comprehensive SEO strategies that drive organic traffic and conversions.</p>
+                </div>
+                <div class="service-card">
+                    <div style="font-size: 3rem; color: #ff6b6b;">📱</div>
+                    <h3>Social Media Marketing</h3>
+                    <p>Engage your audience and build brand loyalty through targeted social media campaigns.</p>
+                </div>
+                <div class="service-card">
+                    <div style="font-size: 3rem; color: #4ecdc4;">💰</div>
+                    <h3>Paid Advertising</h3>
+                    <p>Maximize ROI with Google Ads, Facebook Ads, and other paid advertising platforms.</p>
+                </div>
+                <div class="service-card">
+                    <div style="font-size: 3rem; color: #45b7d1;">📧</div>
+                    <h3>Email Marketing</h3>
+                    <p>Nurture leads and drive sales with automated email campaigns and newsletters.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat">
+                    <div class="stat-number">500+</div>
+                    <div>Projects Completed</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">98%</div>
+                    <div>Client Satisfaction</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">300%</div>
+                    <div>Avg ROI Growth</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">24/7</div>
+                    <div>Support Available</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><strong>Phone:</strong> 0303-6692246</p>
+                    <p><strong>Email:</strong> Samiullah777dr@gmail.com</p>
+                    <p><strong>Address:</strong> Lodhran, Pakistan</p>
+                    <p>Ready to grow your business? Let's discuss your digital marketing needs.</p>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Your Phone">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="contact-details">
+                    <strong>Sami Ullah Digital Marketing</strong><br>
+                    Lodhran, Pakistan | 0303-6692246
+                </div>
+                <div>
+                    © 2025 Sami Ullah. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Form submission
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! I will contact you soon.');
+            this.reset();
+        });
+
+        // Mobile menu toggle (for future enhancement)
+        function toggleMobileMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+        }
+    </script>
+</body>
+</html><!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <link rel="stylesheet" href="styles/style.css"/>
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    Hello, World!
+  </h1>
+</body>
+</html>
